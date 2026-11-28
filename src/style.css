@@ -1,0 +1,112 @@
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background-color: #FCFAF4;
+  color: #0C2419;
+  -webkit-font-smoothing: antialiased;
+}
+::selection {
+  background-color: #DFB65F;
+  color: #071510;
+}
+.eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.rule-grid {
+  background-image: linear-gradient(to right, rgba(12, 36, 25, 0.06) 1px, transparent 1px);
+  background-size: 25% 100%;
+}
+*:focus-visible {
+  outline: 2px solid #B4832A;
+  outline-offset: 3px;
+}
+
+/* --- Animation utilities (recreating framer-motion behaviour) --- */
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(var(--fiu-y, 20px));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(1.02); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes marquee-x {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(var(--fiu-y, 20px));
+}
+.reveal.is-visible {
+  animation: fade-in-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: var(--fiu-delay, 0s);
+}
+
+.marquee-track {
+  animation: marquee-x 26s linear infinite;
+}
+
+/* height-auto accordion transition */
+.accordion-enter-active,
+.accordion-leave-active {
+  transition: height 0.28s ease-in-out, opacity 0.28s ease-in-out;
+  overflow: hidden;
+}
+.accordion-enter-from,
+.accordion-leave-to {
+  height: 0 !important;
+  opacity: 0;
+}
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.25s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+.imgfade-enter-active {
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.imgfade-leave-active {
+  transition: opacity 0.4s ease;
+}
+.imgfade-enter-from {
+  opacity: 0;
+  transform: scale(1.04);
+}
+.imgfade-leave-to {
+  opacity: 0;
+}
