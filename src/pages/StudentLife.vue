@@ -57,7 +57,7 @@ const { target: houseBarsTarget, isVisible: houseBarsVisible } = useInView({ onc
     <div class="mx-auto max-w-8xl px-5 py-16 sm:px-8 lg:py-24">
       <SectionHeading
         eyebrow="The four houses"
-        title="Everybody is in a house from the first morning, for all seven years."
+        title="Everybody is in a house from the first morning, for all six years."
         :lede="`Points come from everything: fixtures, concerts, debating, attendance and service. ${leader.name} currently leads the shield.`"
       />
       <div ref="houseBarsTarget" class="mt-14 grid gap-5 sm:grid-cols-2">

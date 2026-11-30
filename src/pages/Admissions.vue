@@ -27,8 +27,8 @@ const openEvents = computed(() => events.filter((e) => e.type === 'Open Evening'
 const eventTypes = [
   {
     title: 'Open Day',
-    when: 'Thursday 8 October, 10.00am – 2.00pm',
-    body: 'Every department open, students staffing their own subject stands, and the Principal speaking twice so you can catch whichever slot suits.'
+    when: 'Next date to be announced',
+    body: 'We will publish the next Open Day date here. In the meantime, book a Wednesday morning tour during term to see the school in action.'
   },
   {
     title: 'Wednesday morning tours',

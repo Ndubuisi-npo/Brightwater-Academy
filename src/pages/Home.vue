@@ -17,7 +17,7 @@ import CtaBand from '@/components/CtaBand.vue'
   <NewsPreview />
   <CtaBand
     title="JSS1 applications close on 30 April."
-    body="Come to the Open Day on 8 October, or join a student-led tour on any Wednesday morning in term time. No appointment, no sales pitch — just an ordinary school day."
+    body="Join a student-led tour on any Wednesday morning in term time. No sales pitch — just an ordinary school day. The next Open Day date will be announced here."
     :primary="{ label: 'How to apply', to: '/admissions#process' }"
     :secondary="{ label: 'Book a Wednesday tour', to: '/contact#form' }"
   />

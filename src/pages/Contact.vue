@@ -154,7 +154,7 @@ const visitPoints = [
                   :aria-invalid="Boolean(errors.name)"
                   :aria-describedby="errors.name ? 'name-error' : undefined"
                   :class="['mt-2.5', fieldClass(errors.name)]"
-                  placeholder="Jo Prichard"
+                  placeholder="Your name"
                   @input="clearError('name')"
                 />
                 <p v-if="errors.name" id="name-error" class="mt-2 flex items-center gap-2 text-sm text-clay-600">
@@ -190,7 +190,7 @@ const visitPoints = [
                   id="phone"
                   v-model="form.phone"
                   :class="['mt-2.5', fieldClass()]"
-                  placeholder="01600 000 000"
+                  placeholder="0800 000 0000"
                 />
               </div>
               <div>

@@ -51,8 +51,8 @@ const headingLines = ['A school that', 'takes teenagers', 'seriously.']
         <div class="hero-fade mt-10 flex items-center gap-4 border-t border-forest-900/10 pt-6" style="animation-delay: 0.6s">
           <CalendarDays class="h-5 w-5 shrink-0 text-brass-600" />
           <p class="text-sm text-forest-900/70">
-            <span class="font-semibold text-forest-900">Next Open Day:</span> Thursday 8 October, 10.00am — no
-            booking needed, tours led by students.
+            <span class="font-semibold text-forest-900">Wednesday tours:</span> Student-led visits run during
+            term. Contact admissions to arrange a visit.
           </p>
         </div>
       </div>
@@ -66,7 +66,7 @@ const headingLines = ['A school that', 'takes teenagers', 'seriously.']
           />
         </div>
         <div class="absolute -bottom-6 left-6 max-w-[16rem] bg-forest-900 p-6 text-cream shadow-xl sm:left-auto sm:right-6">
-          <p class="font-display text-4xl leading-none text-brass-300">1903</p>
+          <p class="font-display text-4xl leading-none text-brass-300">{{ school.founded }}</p>
           <p class="mt-2 text-sm leading-snug text-cream/70">
             Teaching in Lekki, Lagos, for over a quarter of a century.
           </p>

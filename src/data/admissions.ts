@@ -4,8 +4,8 @@ export const applicationSteps = [
   {
     step: '01',
     title: 'Come and look',
-    when: 'Open Day in October, or any Wednesday',
-    body: 'Open Day on 8 October, plus small tours every Wednesday at 10.00am during term. Tours are led by students, and you can ask them anything, including the questions you feel awkward asking staff.'
+    when: 'Open Day dates announced here, or any Wednesday',
+    body: 'The next Open Day date will be announced here. Small tours also run every Wednesday at 10.00am during term, led by students who can answer the questions you feel awkward asking staff.'
   },
   {
     step: '02',

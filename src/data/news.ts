@@ -65,7 +65,6 @@ export const news: NewsItem[] = [
 ]
 
 export const events: EventItem[] = [
-  { title: 'Open Day', date: '2026-10-08', time: '10.00am – 2.00pm', location: 'Main campus, Freedom Way', audience: 'Prospective families', type: 'Open Evening' },
   { title: 'Entrance Examination (JSS1 & SSS1)', date: '2026-11-14', time: '9.00am', location: 'Examination Hall', audience: 'Applicant families', type: 'Deadline' },
   { title: 'First Term Cultural Day', date: '2026-11-20', time: '9.00am – 3.00pm', location: 'School field', audience: 'All welcome', type: 'Performance' },
   { title: 'PTA General Meeting', date: '2026-11-28', time: '10.00am', location: 'Main Hall', audience: 'All parents', type: 'Meeting' },
