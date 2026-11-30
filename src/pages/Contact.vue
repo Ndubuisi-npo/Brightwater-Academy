@@ -7,6 +7,7 @@ import {
   Bus,
   Car,
   Landmark,
+  MessageCircle,
   Check,
   Loader2,
   AlertCircle
@@ -15,7 +16,7 @@ import PageHeader from '@/components/PageHeader.vue'
 import ChapterNav from '@/components/ChapterNav.vue'
 import SectionHeading from '@/components/SectionHeading.vue'
 import Reveal from '@/components/Reveal.vue'
-import { school } from '@/data/school'
+import { school, whatsappNumber, whatsappUrl } from '@/data/school'
 import { directory } from '@/data/people'
 import { images } from '@/data/images'
 
@@ -256,6 +257,15 @@ const visitPoints = [
             <a :href="`mailto:${school.email}`" class="flex items-center gap-3.5 break-all text-cream/75 hover:text-brass-200">
               <Mail class="h-4 w-4 shrink-0 text-brass-300" />
               {{ school.email }}
+            </a>
+            <a
+              :href="whatsappUrl"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center gap-3.5 text-cream/75 hover:text-brass-200"
+            >
+              <MessageCircle class="h-4 w-4 shrink-0 text-brass-300" />
+              WhatsApp {{ whatsappNumber }}
             </a>
             <div class="flex items-start gap-3.5">
               <Clock class="mt-0.5 h-4 w-4 shrink-0 text-brass-300" />

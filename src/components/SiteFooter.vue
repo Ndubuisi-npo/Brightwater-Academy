@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { RouterLink } from 'vue-router'
-import { MapPin, Mail, Clock } from 'lucide-vue-next'
+import { MapPin, Mail, Clock, MessageCircle } from 'lucide-vue-next'
 import { navigation } from '@/data/navigation'
-import { school } from '@/data/school'
+import { school, whatsappNumber, whatsappUrl } from '@/data/school'
 import Crest from './Crest.vue'
 
 const footerNav = navigation.slice(0, 6)
@@ -30,6 +30,15 @@ const year = new Date().getFullYear()
             <a :href="`mailto:${school.email}`" class="flex items-center gap-3 hover:text-brass-200">
               <Mail class="h-4 w-4 shrink-0 text-brass-300" />
               {{ school.email }}
+            </a>
+            <a
+              :href="whatsappUrl"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center gap-3 hover:text-brass-200"
+            >
+              <MessageCircle class="h-4 w-4 shrink-0 text-brass-300" />
+              WhatsApp {{ whatsappNumber }}
             </a>
             <div class="flex items-start gap-3">
               <Clock class="mt-0.5 h-4 w-4 shrink-0 text-brass-300" />

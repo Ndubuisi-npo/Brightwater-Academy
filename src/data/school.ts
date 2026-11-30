@@ -19,6 +19,9 @@ export const school = {
   accreditation: 'Approved by the Lagos State Ministry of Education'
 }
 
+export const whatsappNumber = '+234 9110124673'
+export const whatsappUrl = `https://wa.me/${whatsappNumber.replace(/\D/g, '')}`
+
 export const stats: Stat[] = [
   { value: '1,050', label: 'Students', detail: 'JSS1 to SSS3, day and boarding' },
   { value: '32', label: 'Average class size', detail: 'Capped at 35 across all levels' },
