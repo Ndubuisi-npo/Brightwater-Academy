@@ -51,7 +51,7 @@ export const navigation: NavItem[] = [
       { label: 'The four houses', to: '/student-life#houses', blurb: 'Niger, Benue, Kaduna, Cross River' },
       { label: 'Clubs & societies', to: '/student-life#clubs', blurb: 'JETS, Press, Debate, Red Cross and more' },
       { label: 'Sport', to: '/student-life#sport', blurb: 'Everyone plays, whatever the standard' },
-      { label: 'A day at Fountain Heights', to: '/student-life#day', blurb: 'Assembly to closing, 7.30am to 3.30pm' }
+      { label: 'A day at Brightwater Academy', to: '/student-life#day', blurb: 'Assembly to closing, 7.30am to 3.30pm' }
     ]
   },
   {

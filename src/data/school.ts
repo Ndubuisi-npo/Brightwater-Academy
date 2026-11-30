@@ -1,8 +1,8 @@
 import type { Stat, House } from '../types/school'
 
 export const school = {
-  name: 'Fountain Heights',
-  fullName: 'Fountain Heights College',
+  name: 'Brightwater Academy',
+  fullName: 'Brightwater Academy',
   motto: 'Knowledge, Character, Excellence',
   founded: 1998,
   ages: 'JSS1 – SSS3 (Ages 10–17)',
@@ -16,7 +16,7 @@ export const school = {
   },
   phone: '0803 456 7890',
   phoneAlt: '0912 345 6789',
-  email: 'info@fountainheightscollege.edu.ng',
+  email: 'info@brightwateracademy.edu.ng',
   hours: 'School office open Monday to Friday, 8.00am – 4.00pm',
   accreditation: 'Approved by the Lagos State Ministry of Education'
 }
@@ -55,7 +55,7 @@ export const houses: House[] = [
 ]
 
 export const timeline = [
-  { year: '1998', title: 'Fountain Heights opens', body: 'Founded with 96 pupils in a single block on Freedom Way, offering JSS1 to JSS3 only.' },
+  { year: '1998', title: 'Brightwater Academy opens', body: 'Founded with 96 pupils in a single block on Freedom Way, offering JSS1 to JSS3 only.' },
   { year: '2001', title: 'Senior Secondary begins', body: 'The first set of SSS1 students is admitted, and the school introduces the Science, Arts and Commercial streams.' },
   { year: '2004', title: 'Boarding house opens', body: 'A dedicated boarding facility for students travelling from outside Lagos, with resident matrons and housemasters.' },
   { year: '2012', title: 'Science & ICT block', body: 'Three new laboratories and a computer suite, funded jointly by the Trust and the Old Students Association.' },

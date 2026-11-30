@@ -45,7 +45,7 @@ const headerMeta = [
 
   <section id="stories" class="scroll-mt-32 bg-paper">
     <div class="mx-auto max-w-8xl px-5 py-16 sm:px-8 lg:py-24">
-      <SectionHeading eyebrow="Latest stories" title="What has been happening at Fountain Heights.">
+      <SectionHeading eyebrow="Latest stories" title="What has been happening at Brightwater Academy.">
         <template #aside>
           <div class="flex flex-wrap gap-2">
             <button

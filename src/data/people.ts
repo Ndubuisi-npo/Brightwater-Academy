@@ -7,21 +7,21 @@ export const leadership: Person[] = [
     role: 'Principal',
     image: images.head,
     bio: 'Principal since 2015, previously a chemistry teacher for sixteen years. Still teaches one SSS2 class every week because "you lose touch with the students if you only sit in the office".',
-    email: 'principal@fountainheightscollege.edu.ng'
+    email: 'principal@brightwateracademy.edu.ng'
   },
   {
     name: 'Mr Chidi Umeh',
     role: 'Vice Principal, Academics',
     image: images.deputy,
     bio: 'Oversees the timetable, exam preparation and departmental planning. Tracks every WAEC and NECO entry personally, subject by subject.',
-    email: 'academics@fountainheightscollege.edu.ng'
+    email: 'academics@brightwateracademy.edu.ng'
   },
   {
     name: 'Mrs Folake Adebayo',
     role: 'Vice Principal, Administration & Welfare',
     image: images.pastoral,
     bio: 'Leads discipline, boarding welfare and the guidance and counselling unit. The first call when something at home is affecting a student.',
-    email: 'welfare@fountainheightscollege.edu.ng'
+    email: 'welfare@brightwateracademy.edu.ng'
   }
 ]
 
@@ -33,10 +33,10 @@ export const governors: Person[] = [
 ]
 
 export const directory = [
-  { need: 'Absence, lateness or illness', contact: 'Attendance Office', detail: 'attendance@fountainheightscollege.edu.ng · 0803 456 7890', response: 'Report before 7.45am' },
-  { need: 'Something affecting your child', contact: 'Mrs Folake Adebayo, Welfare', detail: 'welfare@fountainheightscollege.edu.ng', response: 'Same day where possible' },
+  { need: 'Absence, lateness or illness', contact: 'Attendance Office', detail: 'attendance@brightwateracademy.edu.ng · 0803 456 7890', response: 'Report before 7.45am' },
+  { need: 'Something affecting your child', contact: 'Mrs Folake Adebayo, Welfare', detail: 'welfare@brightwateracademy.edu.ng', response: 'Same day where possible' },
   { need: 'Subject progress or homework', contact: 'Your child\u2019s subject teacher', detail: 'Through the class teacher or form master', response: 'Within two working days' },
-  { need: 'Admissions and entrance exams', contact: 'Admissions Office', detail: 'admissions@fountainheightscollege.edu.ng · 0912 345 6789', response: 'Within one working day' },
-  { need: 'School fees and payment plans', contact: 'Bursary', detail: 'bursary@fountainheightscollege.edu.ng', response: 'Within two working days' },
-  { need: 'A complaint or a compliment', contact: 'Principal\u2019s Office', detail: 'principal@fountainheightscollege.edu.ng', response: 'Acknowledged within 24 hours' }
+  { need: 'Admissions and entrance exams', contact: 'Admissions Office', detail: 'admissions@brightwateracademy.edu.ng · 0912 345 6789', response: 'Within one working day' },
+  { need: 'School fees and payment plans', contact: 'Bursary', detail: 'bursary@brightwateracademy.edu.ng', response: 'Within two working days' },
+  { need: 'A complaint or a compliment', contact: 'Principal\u2019s Office', detail: 'principal@brightwateracademy.edu.ng', response: 'Acknowledged within 24 hours' }
 ]

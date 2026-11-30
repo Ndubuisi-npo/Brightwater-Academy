@@ -62,7 +62,7 @@ const { onEnter, onAfterEnter, onLeave } = useAccordionTransition()
           <SectionHeading
             eyebrow="Our approach"
             title="Knowledge first, then the argument about it."
-            lede="Every scheme of work at Fountain Heights is built the same way: a body of knowledge worth having, then a question about it that has no tidy answer."
+            lede="Every scheme of work at Brightwater Academy is built the same way: a body of knowledge worth having, then a question about it that has no tidy answer."
           />
           <div class="mt-8 space-y-5 text-base leading-relaxed text-forest-900/70">
             <p>

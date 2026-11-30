@@ -19,7 +19,7 @@ const upcoming = computed(() => events.slice(0, 6))
         <div>
           <Reveal class-name="flex items-end justify-between gap-6">
             <div>
-              <p class="eyebrow text-brass-600">From Fountain Heights</p>
+              <p class="eyebrow text-brass-600">From Brightwater Academy</p>
               <h2 class="mt-4 font-display text-3xl leading-tight tracking-tight text-forest-900 sm:text-[2.4rem]">
                 This week at school
               </h2>

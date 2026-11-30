@@ -18,7 +18,7 @@ const stemStroke = computed(() => (props.tone === 'light' ? '#071510' : '#FCFAF4
 </script>
 
 <template>
-  <svg viewBox="0 0 40 44" :class="className" role="img" aria-label="Fountain Heights College crest">
+  <svg viewBox="0 0 40 44" :class="className" role="img" aria-label="Brightwater Academy crest">
     <path
       d="M2 2h36v24c0 8.5-7.4 13.2-18 16C9.4 39.2 2 34.5 2 26V2Z"
       fill="none"
@@ -40,7 +40,7 @@ const stemStroke = computed(() => (props.tone === 'light' ? '#071510' : '#FCFAF4
       :fill="stroke"
       font-family="Fraunces, Georgia, serif"
     >
-      AG
+      BA
     </text>
   </svg>
 </template>

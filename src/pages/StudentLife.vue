@@ -15,7 +15,7 @@ const chapters = [
   { id: 'houses', label: 'The four houses' },
   { id: 'clubs', label: 'Clubs & societies' },
   { id: 'sport', label: 'Sport' },
-  { id: 'day', label: 'A day at Fountain Heights' },
+  { id: 'day', label: 'A day at Brightwater Academy' },
   { id: 'support', label: 'Pastoral care' }
 ]
 
@@ -166,7 +166,7 @@ const { target: houseBarsTarget, isVisible: houseBarsVisible } = useInView({ onc
   <section id="day" class="scroll-mt-32 bg-paper">
     <div class="mx-auto max-w-8xl px-5 py-16 sm:px-8 lg:py-24">
       <SectionHeading
-        eyebrow="A day at Fountain Heights"
+        eyebrow="A day at Brightwater Academy"
         title="Bell to bell, and what happens either side of it."
         lede="Six fifty-minute lessons, a fifty-five minute lunch, and a five-minute movement gap between lessons instead of a scramble."
       />

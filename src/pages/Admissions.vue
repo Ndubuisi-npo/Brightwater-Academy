@@ -178,10 +178,10 @@ const eventTypes = [
               then arrange a visit before you commit.
             </p>
             <a
-              href="mailto:admissions@fountainheightscollege.edu.ng"
+              href="mailto:admissions@brightwateracademy.edu.ng"
               class="mt-4 inline-block break-all text-sm text-forest-800 underline decoration-brass-400 underline-offset-4"
             >
-              admissions@fountainheightscollege.edu.ng
+              admissions@brightwateracademy.edu.ng
             </a>
           </div>
           <div class="border border-forest-900/10 p-7">
@@ -217,6 +217,6 @@ const eventTypes = [
     title="Come on a Wednesday. Bring your list of awkward questions."
     body="Tours are small, honest and led by students. Email or phone the admissions office and we will usually fit you in the same week."
     :primary="{ label: 'Request a tour', to: '/contact#form' }"
-    :secondary="{ label: 'See a day at Fountain Heights', to: '/student-life#day' }"
+    :secondary="{ label: 'See a day at Brightwater Academy', to: '/student-life#day' }"
   />
 </template>

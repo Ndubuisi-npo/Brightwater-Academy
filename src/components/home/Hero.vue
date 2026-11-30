@@ -44,7 +44,7 @@ const headingLines = ['A school that', 'takes teenagers', 'seriously.']
             to="/our-school"
             class="inline-flex items-center border border-forest-900/25 px-6 py-4 text-[11px] font-semibold uppercase tracking-widest2 text-forest-900 transition-colors hover:bg-forest-900/[0.06]"
           >
-            Why Fountain Heights
+            Why Brightwater Academy
           </RouterLink>
         </div>
 
@@ -61,7 +61,7 @@ const headingLines = ['A school that', 'takes teenagers', 'seriously.']
         <div class="relative aspect-[4/3] overflow-hidden">
           <img
             :src="images.campus"
-            alt="Students walking through the Fountain Heights courtyard on a school morning"
+            alt="Students walking through the Brightwater Academy courtyard on a school morning"
             class="h-full w-full object-cover"
           />
         </div>
