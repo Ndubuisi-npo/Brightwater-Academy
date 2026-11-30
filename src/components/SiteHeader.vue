@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { RouterLink, useRoute } from 'vue-router'
-import { Menu, Phone } from 'lucide-vue-next'
+import { Menu } from 'lucide-vue-next'
 import { navigation, utilityLinks } from '@/data/navigation'
 import { school } from '@/data/school'
 import Crest from './Crest.vue'
@@ -42,10 +42,6 @@ const primaryNav = navigation.slice(0, 5)
         <RouterLink v-for="link in utilityLinks" :key="link.label" :to="link.to" class="transition-colors hover:text-cream">
           {{ link.label }}
         </RouterLink>
-        <a :href="`tel:${school.phone.replace(/\s/g, '')}`" class="flex items-center gap-2 transition-colors hover:text-cream">
-          <Phone class="h-3 w-3" />
-          {{ school.phone }}
-        </a>
       </div>
     </div>
   </div>

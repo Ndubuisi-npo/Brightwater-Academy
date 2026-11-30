@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { RouterLink } from 'vue-router'
-import { MapPin, Phone, Mail, Clock } from 'lucide-vue-next'
+import { MapPin, Mail, Clock } from 'lucide-vue-next'
 import { navigation } from '@/data/navigation'
 import { school } from '@/data/school'
 import Crest from './Crest.vue'
@@ -27,10 +27,6 @@ const year = new Date().getFullYear()
               <MapPin class="mt-0.5 h-4 w-4 shrink-0 text-brass-300" />
               <span> {{ school.address.line1 }}, {{ school.address.line2 }}, {{ school.address.postcode }} </span>
             </div>
-            <a :href="`tel:${school.phone.replace(/\s/g, '')}`" class="flex items-center gap-3 hover:text-brass-200">
-              <Phone class="h-4 w-4 shrink-0 text-brass-300" />
-              {{ school.phone }}
-            </a>
             <a :href="`mailto:${school.email}`" class="flex items-center gap-3 hover:text-brass-200">
               <Mail class="h-4 w-4 shrink-0 text-brass-300" />
               {{ school.email }}

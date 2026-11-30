@@ -2,7 +2,6 @@
 import { reactive, ref } from 'vue'
 import {
   MapPin,
-  Phone,
   Mail,
   Clock,
   Bus,
@@ -36,7 +35,6 @@ const reasons = [
 ]
 
 const headerMeta = [
-  { label: 'Telephone', value: school.phone },
   { label: 'Location', value: 'Lekki, Lagos' },
   { label: 'Office hours', value: '8.00 – 4.00' },
   { label: 'Reply time', value: '1 working day' }
@@ -122,7 +120,7 @@ const visitPoints = [
         <SectionHeading
           eyebrow="Message the office"
           title="Send us a message and we will reply within one working day."
-          lede="If it is urgent — an absence, or something happening today — please phone instead. Email is checked hourly during the school day."
+          lede="For urgent matters during office hours, email the school office so your message can be routed promptly. Email is checked hourly during the school day."
         />
 
         <Transition name="fade" mode="out-in">
@@ -190,7 +188,7 @@ const visitPoints = [
                   id="phone"
                   v-model="form.phone"
                   :class="['mt-2.5', fieldClass()]"
-                  placeholder="0800 000 0000"
+                  placeholder="+234 80X XXX XXXX"
                 />
               </div>
               <div>
@@ -255,10 +253,6 @@ const visitPoints = [
                 {{ school.address.postcode }}
               </span>
             </div>
-            <a :href="`tel:${school.phone.replace(/\s/g, '')}`" class="flex items-center gap-3.5 text-cream/75 hover:text-brass-200">
-              <Phone class="h-4 w-4 shrink-0 text-brass-300" />
-              {{ school.phone }}
-            </a>
             <a :href="`mailto:${school.email}`" class="flex items-center gap-3.5 break-all text-cream/75 hover:text-brass-200">
               <Mail class="h-4 w-4 shrink-0 text-brass-300" />
               {{ school.email }}
@@ -269,7 +263,7 @@ const visitPoints = [
             </div>
           </dl>
           <p class="mt-8 border-t border-white/10 pt-6 text-sm leading-relaxed text-cream/55">
-            Out of hours, urgent welfare concerns for boarding students should go to the duty matron on 0803 456 7890.
+            For urgent out-of-hours boarding welfare concerns, contact the school office to confirm the duty matron's current number.
           </p>
         </div>
         <img :src="images.openDay" alt="Families visiting the school on an open day" class="mt-6 aspect-[16/9] w-full object-cover" />

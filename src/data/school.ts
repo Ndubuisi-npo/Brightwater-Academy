@@ -14,8 +14,6 @@ export const school = {
     line2: 'Lekki, Lagos State',
     postcode: 'Nigeria'
   },
-  phone: '0803 456 7890',
-  phoneAlt: '0912 345 6789',
   email: 'info@brightwateracademy.edu.ng',
   hours: 'School office open Monday to Friday, 8.00am – 4.00pm',
   accreditation: 'Approved by the Lagos State Ministry of Education'

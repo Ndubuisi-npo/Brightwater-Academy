@@ -15,7 +15,7 @@ const tiles = [
   },
   {
     label: 'Music & drama',
-    detail: 'Two ensembles, a jazz band and a spring production staged in the round.',
+    detail: 'Two ensembles, a jazz band and an annual production staged in the round.',
     image: images.drama,
     to: '/student-life#clubs',
     span: 'lg:col-span-2'

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { watch } from 'vue'
 import { RouterLink } from 'vue-router'
-import { ArrowUpRight, X, Phone, Mail } from 'lucide-vue-next'
+import { ArrowUpRight, X, Mail } from 'lucide-vue-next'
 import { navigation } from '@/data/navigation'
 import { school } from '@/data/school'
 import Crest from './Crest.vue'
@@ -107,9 +107,6 @@ watch(
                 <p class="mt-3 max-w-md font-display text-xl leading-snug text-cream/90">{{ current.blurb }}</p>
               </div>
               <div class="mt-10 grid gap-3 border-t border-white/10 pt-6 text-sm text-cream/70">
-                <a :href="`tel:${school.phone.replace(/\s/g, '')}`" class="flex items-center gap-3 hover:text-brass-200">
-                  <Phone class="h-4 w-4" /> {{ school.phone }}
-                </a>
                 <a :href="`mailto:${school.email}`" class="flex items-center gap-3 hover:text-brass-200">
                   <Mail class="h-4 w-4" /> {{ school.email }}
                 </a>

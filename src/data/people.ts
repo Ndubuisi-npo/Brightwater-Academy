@@ -33,10 +33,10 @@ export const governors: Person[] = [
 ]
 
 export const directory = [
-  { need: 'Absence, lateness or illness', contact: 'Attendance Office', detail: 'attendance@brightwateracademy.edu.ng · 0803 456 7890', response: 'Report before 7.45am' },
+  { need: 'Absence, lateness or illness', contact: 'Attendance Office', detail: 'attendance@brightwateracademy.edu.ng', response: 'Report before 7.45am' },
   { need: 'Something affecting your child', contact: 'Mrs Folake Adebayo, Welfare', detail: 'welfare@brightwateracademy.edu.ng', response: 'Same day where possible' },
   { need: 'Subject progress or homework', contact: 'Your child\u2019s subject teacher', detail: 'Through the class teacher or form master', response: 'Within two working days' },
-  { need: 'Admissions and entrance exams', contact: 'Admissions Office', detail: 'admissions@brightwateracademy.edu.ng · 0912 345 6789', response: 'Within one working day' },
+  { need: 'Admissions and entrance exams', contact: 'Admissions Office', detail: 'admissions@brightwateracademy.edu.ng', response: 'Within one working day' },
   { need: 'School fees and payment plans', contact: 'Bursary', detail: 'bursary@brightwateracademy.edu.ng', response: 'Within two working days' },
   { need: 'A complaint or a compliment', contact: 'Principal\u2019s Office', detail: 'principal@brightwateracademy.edu.ng', response: 'Acknowledged within 24 hours' }
 ]

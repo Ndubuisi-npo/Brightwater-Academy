@@ -66,9 +66,9 @@ const { onEnter, onAfterEnter, onLeave } = useAccordionTransition()
           />
           <div class="mt-8 space-y-5 text-base leading-relaxed text-forest-900/70">
             <p>
-              Departments plan across each other. When Year 8 meets the industrial revolution in history in
-              October, they meet Victorian writing in English in November and the chemistry of iron in January.
-              Students notice, and they start making connections we did not plan for.
+              Departments plan across each other. When JSS2 studies Nigeria's path to independence in History,
+              students read Nigerian writing in English and connect Chemistry to the water quality of their local
+              environment. They start making connections we did not plan for.
             </p>
             <p>
               Assessment is deliberately unglamorous: low-stakes recall every lesson, one substantial piece of

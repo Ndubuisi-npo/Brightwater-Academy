@@ -68,7 +68,7 @@ export const events: EventItem[] = [
   { title: 'Entrance Examination (JSS1 & SSS1)', date: '2026-11-14', time: '9.00am', location: 'Examination Hall', audience: 'Applicant families', type: 'Deadline' },
   { title: 'First Term Cultural Day', date: '2026-11-20', time: '9.00am – 3.00pm', location: 'School field', audience: 'All welcome', type: 'Performance' },
   { title: 'PTA General Meeting', date: '2026-11-28', time: '10.00am', location: 'Main Hall', audience: 'All parents', type: 'Meeting' },
-  { title: 'Senior football vs Chrisland College', date: '2026-12-02', time: '3.00pm', location: 'School field', audience: 'Spectators welcome', type: 'Fixture' },
+  { title: 'Senior football vs Asterfield Academy', date: '2026-12-02', time: '3.00pm', location: 'School field', audience: 'Spectators welcome', type: 'Fixture' },
   { title: 'First Term ends', date: '2026-12-18', time: 'Midday', location: 'Whole school', audience: 'All students', type: 'Deadline' },
   { title: 'Speech & Prize-Giving Day', date: '2027-04-16', time: '10.00am', location: 'Main Hall', audience: 'All welcome', type: 'Performance' },
   { title: 'JAMB/UTME Registration Deadline', date: '2027-03-15', time: 'Midnight', location: 'Online portal', audience: 'SSS3 students', type: 'Deadline' }

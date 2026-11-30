@@ -9,7 +9,15 @@ import { formatDayMonth } from '@/utils/format'
 
 const featured = computed(() => news[0])
 const rest = computed(() => news.slice(1, 3))
-const upcoming = computed(() => events.slice(0, 6))
+const upcoming = computed(() => {
+  const now = new Date()
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate())
+
+  return events
+    .filter((event) => new Date(`${event.date}T00:00:00`) >= today)
+    .sort((a, b) => a.date.localeCompare(b.date))
+    .slice(0, 6)
+})
 </script>
 
 <template>
